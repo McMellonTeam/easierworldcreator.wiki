@@ -44,21 +44,12 @@ gives an avarage calculating time of 476 ms when using `Math.cos()`, using the c
 
 ### Using the library
 the methods comes with common parameter : 
-
-`StructureWorldAccess world` that is used to put the structure in the world. `StructureWorldAccess` allow you to use the feature either during world gen or not
-
-`BlockPos pos` the position of the center of the structure
-
-`Boolean force` to replace existing blocks by your structure if true
-
-`List<Block> stateToForce` a list of blocks that the structure can still replace when `boolean force = false`
-
-`List<BlockState> stateToPlace` a list to place your blocks in a random order. If you only provide one blockState, it will only place this blockState
-
+you can see more on the others pages of the wiki
 ## Future?
 I continue to develop actively this mod to support more and more possible things. You have any idea, suggestion on how to improve the mod? Let me know on the [github](https://github.com/RodoFire/easierworldcreator). 
 
 I am rewriting the entire mod for more possibilities and for easier usage.
+
 
 
 
