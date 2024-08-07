@@ -1,1 +1,0 @@
-every shape comes with common parameters, I will explain them in this page
