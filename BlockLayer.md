@@ -12,7 +12,8 @@ On a superflat world, you can see 3 layers,
 * the second is composed of dirt with a depth of 3 blocks
 * then the last is bedrock with 1 block depth
 
-we would have translated that as : ```java
+we would have translated that as : 
+```java
 new BlockLayer(List/of(Blocks.GRASS.getDefaultState()),1);
 new BlockLayer(List/of(Blocks.DIRT.getDefaultState()),3);
 new BlockLayer(List/of(Blocks.BEDROCK.getDefaultState()),1); 
