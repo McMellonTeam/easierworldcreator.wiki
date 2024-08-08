@@ -49,7 +49,6 @@ you can see more on the others pages of the wiki
 ## Future?
 I continue to develop actively this mod to support more and more possible things. You have any idea, suggestion on how to improve the mod? Let me know on the [github](https://github.com/RodoFire/easierworldcreator). 
 
-I am rewriting the entire mod for more possibilities and for easier usage.
 
 
 
