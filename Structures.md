@@ -24,5 +24,28 @@ circle.setRadiusZ([...])
 you can see here an ellipsoid of a radiusx = 10, radiusz = 5 on top of a circle of a radius of 10 on top of the previous circle
 ![image](https://github.com/user-attachments/assets/0e1f2a07-4c2b-4958-8963-88ae4b61a124)
 
-## cylinder
+## Cylinder
+### Base
+as previously show, you can create a cylinder by doing this : 
+```java
+CylinderGen cylinder= new CylinderGen(world, pos, 10,20);
+cylinder.setBlockLayers(new BlockLayer([...]))
+cylinder.place()
+```
+this will create a cylinder of a radius of 10 blocks with a height of 20 blocks
+![image](https://github.com/user-attachments/assets/b2f9f648-aaee-4a22-81cb-def622782c9c)
 
+### Changing values
+Like the circle, you can change the radius as well as the height before placing the structure.
+
+## Sphere
+like previously, to generate a sphere, you can do this 
+```java
+SphereGen sphere= new SphereGen(world, pos, 10);
+sphere.setBlockLayers(new BlockLayer([...]))
+sphere.place()
+```
+![image](https://github.com/user-attachments/assets/cca4a90c-3f8a-4855-bb12-1d671b70b25a)
+
+### changing the radius
+You can change the 3 possible radius 
