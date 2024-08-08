@@ -1,6 +1,6 @@
 # List of every structures
 ## Circle
-### base
+### Base
 you can generate a circle with a radius of 20 blocks by using the following code : 
 ```java
 CircleGen circle = new CircleGen(world, pos, 20);
@@ -11,7 +11,7 @@ this code will place a relatively simple circle :
 ![image](https://github.com/user-attachments/assets/9fd0b1dc-1650-4478-be8f-03377b402ac5)
 
 
-### changing radius
+### Changing radius
 before placing, you can change the radius : 
 ```java
 circle.setRadiusX([...])
@@ -39,6 +39,7 @@ this will create a cylinder of a radius of 10 blocks with a height of 20 blocks
 Like the circle, you can change the radius as well as the height before placing the structure.
 
 ## Sphere
+### Base
 like previously, to generate a sphere, you can do this 
 ```java
 SphereGen sphere= new SphereGen(world, pos, 10);
