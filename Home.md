@@ -14,7 +14,8 @@ you can for the moment create :
   - 2d and 3d ellipsoid
   - Lines between 2 points
   - Spirals and some variations
-  - Tores with free rotation
+  - Tores 
+  - Cylinder
 
 ### Other features?
 Yes there are a performance maths class as well as an utility world gen class that provide useful methods 
