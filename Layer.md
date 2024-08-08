@@ -1,3 +1,4 @@
+# BlockLayer
 ## Base
 a `BlockLayer` is basically a layer of `BlockStates`.
 It is defined by a list of BlockStates and an int that represents the depth of the layer.
@@ -21,3 +22,7 @@ new BlockLayer(List/of(Blocks.BEDROCK.getDefaultState()),1);
 BlockLayers can of course have multiple BlockStates
 
 Be sure to have a depth always superior or equal to 1, or when placing your structure in the world, your layer wont be placed 
+
+# Particle Layer
+
+it is basically the same as `BlockLayer` except that you use a list of `Particle` instead of a list of `BlockStates`
