@@ -48,4 +48,10 @@ sphere.place()
 ![image](https://github.com/user-attachments/assets/cca4a90c-3f8a-4855-bb12-1d671b70b25a)
 
 ### changing the radius
-You can change the 3 possible radius 
+You can change the 3 possible radius : 
+```java
+sphere.setRadiusx(10);
+sphere.setRadiusz(20);
+sphere.setRadiusy(5);
+```
+![image](https://github.com/user-attachments/assets/0023862d-d5a5-4461-a936-88000dd2c01e)
