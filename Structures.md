@@ -1,4 +1,4 @@
-# List Of every structures
+# List of every structures
 ## Circle
 ### base
 you can generate a circle with a radius of 20 blocks by using the following code : 
@@ -21,3 +21,8 @@ and also create an ellipsoid :
 ```java
 circle.setRadiusZ([...])
 ```
+you can see here an ellipsoid of a radiusx = 10, radiusz = 5 on top of a circle of a radius of 10 on top of the previous circle
+![image](https://github.com/user-attachments/assets/0e1f2a07-4c2b-4958-8963-88ae4b61a124)
+
+## cylinder
+
