@@ -69,7 +69,7 @@ this will generate a torus like this :
 ![image](https://github.com/user-attachments/assets/e828222d-821d-4e79-9343-a1a6e8bc731b)
 
 basically, the numbers two numbers that you put you see correspond to this : 
-[insert explaining picture]
+![image](https://github.com/user-attachments/assets/5c933cab-eaed-468e-ba15-55502d151a69)
 ### Changing the values
 Like before, you can change the radius values along the x and z axis.
 [insert picture]
