@@ -49,7 +49,7 @@ sphere.place()
 ![image](https://github.com/user-attachments/assets/cca4a90c-3f8a-4855-bb12-1d671b70b25a)
 
 ### changing the radius
-You can change the 3 possible radius : 
+You can change the three possible radius : 
 ```java
 sphere.setRadiusx(10);
 sphere.setRadiusz(20);
@@ -59,7 +59,7 @@ sphere.setRadiusy(5);
 
 ## Torus
 ### Base
-you can generate a torus Using the followwing code : 
+you can generate a torus Using the following code : 
 ```java
 TorusGen torus = new TorusGen(world, pos, 7, 20);
 torus.setBlockLayers(new BlockLayer([...]))
@@ -70,6 +70,21 @@ this will generate a torus like this :
 
 basically, the numbers two numbers that you put you see correspond to this : 
 ![image](https://github.com/user-attachments/assets/5c933cab-eaed-468e-ba15-55502d151a69)
-### Changing the values
-Like before, you can change the radius values along the x and z axis.
+### Torus Types
+torus generation comes with different types.
+Those types are defined inside the following enum class : 
+```java
+public enum TorusType {
+        FULL,
+        VERTICAL_HALF,
+        HORIZONTAL_HALF,
+        VERTICAL_CUSTOM,
+        HORIZONTAL_CUSTOM,
+        CUSTOM
+    }
+```
+The full torus is the torus that we saw before. Every block will be placed.
+you have example of the different types : 
+
+
 [insert picture]
