@@ -61,14 +61,14 @@ sphere.setRadiusy(5);
 ### Base
 you can generate a torus Using the followwing code : 
 ```java
-TorusGen torus = new TorusGen(world, pos, 10, 15, 5);
+TorusGen torus = new TorusGen(world, pos, 7, 20);
 torus.setBlockLayers(new BlockLayer([...]))
 torus.place()
 ```
 this will generate a torus like this : 
-[insert picture]
+![image](https://github.com/user-attachments/assets/e828222d-821d-4e79-9343-a1a6e8bc731b)
 
-basically, the numbers you see correspond to this : 
+basically, the numbers two numbers that you put you see correspond to this : 
 [insert explaining picture]
 ### Changing the values
 Like before, you can change the radius values along the x and z axis.
