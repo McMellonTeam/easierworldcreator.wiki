@@ -160,3 +160,40 @@ spiralGen.setOffset(90);
 The second spiral has an offset of 90°.
 ![image](https://github.com/user-attachments/assets/ef651761-2de2-4484-94fb-8d29389f4f76)
 
+### Spiral Types
+like the torus, there are different types of spirals defined in an enum : 
+```java
+public enum SpiralType {
+        DEFAULT,
+        HELICOID,
+        HALF_HELICOID,
+        CUSTOM_HELICOOID,
+        DOUBLE_HELICOID,
+        HALF_DOUBLE_HELICOID,
+        CUSTOM_DOUBLE_HELICOID,
+        LARGE_OUTLINE
+}
+```
+We used before the `DEFAULT` type.
+
+here are the different other types: 
+
+* case `HELICOID`:
+creates an helicoid.
+![image](https://github.com/user-attachments/assets/68b073d1-a5dc-494c-8a42-234a67636f35)
+
+you can also set an angle of the sides with a pair: 
+```java
+spiralGen.setHelicoidAngle(new Pair<>(0,80));
+```
+![image](https://github.com/user-attachments/assets/5a4c375a-8445-45e9-b0c4-b19c23c9b948)
+* case `HALF_HELICOID`: 
+creates a hole in the center of the helicoid large of 50% of the radius.
+![image](https://github.com/user-attachments/assets/dfb337a4-6095-4b40-a696-45ea3a444704)
+
+* case `CUSTOM_HELICOID`:
+
+* case `DOUBLE_HELICOID`:
+
+* case `HALF_DOUBLE_HELICOID`:
+ 
