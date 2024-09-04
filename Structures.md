@@ -129,5 +129,34 @@ try {
 this gives you a fairly simple spiral but you can create way more.
 ![image](https://github.com/user-attachments/assets/45224f50-f268-4b17-8ea1-15255670dd53)
 
-### modifying values:
+### Modifying values:
+here you can see what are the values corresponding.
+![image](https://github.com/user-attachments/assets/bc55f483-d267-4075-a8e1-a265d74423e7)
+
+we can change the value of the x and z radius and can create a pair of radius.
+A pair of radius allow us to change automatically the radius depending of the height we're at.
+For example, we set the radiusx the following pair : `new Pair(10,1)`. That means that when the coordinate generation starts, we're at a height of 0, the radius x will be at 10. At the end, the radius will be at 1. This means that when the coordinate generation reached 50% of the height, the radius will be 5 blocks.
+
+In the following case, you can see
+```java
+SpiralGen spiralGen = new SpiralGen(world, pos, Shape.PlaceMoment.OTHER, 10, 60);
+spiralGen.setRadiusx(new Pair<>(10,1));
+spiralGen.setRadiusz(new Pair<>(15,1));
+spiralGen .setBlockLayers(new BlockLayer([...]))
+try {
+    spiralGen.place();
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
+```
+
+You can see the result here.
+![image](https://github.com/user-attachments/assets/23cf29cd-9a2e-4096-b659-3937588196be)
+
+You can also set an offset in degrees: 
+```java
+spiralGen.setOffset(90);
+```
+The second spiral has an offset of 90°.
+![image](https://github.com/user-attachments/assets/ef651761-2de2-4484-94fb-8d29389f4f76)
 
