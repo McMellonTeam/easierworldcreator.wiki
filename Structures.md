@@ -1,11 +1,18 @@
 # List of every structures
+##In this section we're gonna be looking at the shapes only. 
+some code here will be used but are explained in other sections (PlaceMoment as well as the try/catch)
+
 ## Circle
 ### Base
 you can generate a circle with a radius of 20 blocks by using the following code : 
 ```java
-CircleGen circle = new CircleGen(world, pos, 20);
+CircleGen circle = new CircleGen(world, pos, PlaceMoment.OTHER 20);
 circle.setBlockLayers(new BlockLayer([...]))
-circle.place()
+try {
+    circle.place()
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
 ```
 this code will place a relatively simple circle : 
 ![image](https://github.com/user-attachments/assets/9fd0b1dc-1650-4478-be8f-03377b402ac5)
@@ -30,7 +37,11 @@ as previously show, you can create a cylinder by doing this :
 ```java
 CylinderGen cylinder= new CylinderGen(world, pos, 10,20);
 cylinder.setBlockLayers(new BlockLayer([...]))
-cylinder.place()
+try {
+    cylinder.place()
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
 ```
 this will create a cylinder of a radius of 10 blocks with a height of 20 blocks
 ![image](https://github.com/user-attachments/assets/b2f9f648-aaee-4a22-81cb-def622782c9c)
@@ -44,7 +55,11 @@ like previously, to generate a sphere, you can do this
 ```java
 SphereGen sphere= new SphereGen(world, pos, 10);
 sphere.setBlockLayers(new BlockLayer([...]))
-sphere.place()
+try {
+    sphere.place()
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
 ```
 ![image](https://github.com/user-attachments/assets/cca4a90c-3f8a-4855-bb12-1d671b70b25a)
 
@@ -63,7 +78,11 @@ you can generate a torus Using the following code :
 ```java
 TorusGen torus = new TorusGen(world, pos, 7, 20);
 torus.setBlockLayers(new BlockLayer([...]))
-torus.place()
+try{
+    torus.place()
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
 ```
 this will generate a torus like this : 
 ![image](https://github.com/user-attachments/assets/e828222d-821d-4e79-9343-a1a6e8bc731b)
@@ -86,5 +105,22 @@ public enum TorusType {
 The full torus is the torus that we saw before. Every block will be placed.
 you have example of the different types : 
 
+* case FULL, saw earlier,
 
-[insert picture]
+* case VERTICAL_HALF: 
+to invert the direction, you can set a yRotation of 180° (rotations explained in another file)
+![image](https://github.com/user-attachments/assets/1dbc822c-d1e6-4029-b672-c5a19962a7ef)
+
+* cave HORIZONTAL_HALF:
+![image](https://github.com/user-attachments/assets/fed28ed2-27e2-4fd4-b4ee-93826ed618d7)
+
+## Spiral
+you can generate a spiral using the following code : 
+```java
+SpiralGen spiralGen = new SpiralGen(world, pos, Shape.PlaceMoment.OTHER,10,30);
+spiralGen .setBlockLayers(new BlockLayer([...]))
+try {
+    spiralGen.place();
+} catch (IOException e) {
+    throw new RuntimeException(e);
+}
