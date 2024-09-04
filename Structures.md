@@ -115,6 +115,7 @@ to invert the direction, you can set a yRotation of 180° (rotations explained i
 ![image](https://github.com/user-attachments/assets/fed28ed2-27e2-4fd4-b4ee-93826ed618d7)
 
 ## Spiral
+### Base
 you can generate a spiral using the following code : 
 ```java
 SpiralGen spiralGen = new SpiralGen(world, pos, Shape.PlaceMoment.OTHER,10,30);
@@ -124,3 +125,9 @@ try {
 } catch (IOException e) {
     throw new RuntimeException(e);
 }
+```
+this gives you a fairly simple spiral but you can create way more.
+![image](https://github.com/user-attachments/assets/45224f50-f268-4b17-8ea1-15255670dd53)
+
+### modifying values:
+
