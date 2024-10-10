@@ -46,3 +46,10 @@ You can see that:
 * the third `BlockLayer` (the stone/ cobblestone) is put under the firt with a depth of 5;
 * the last `BlockLayer` (the deepslate) is put under the stone/cobblestone until the end of the shape;
 
+the first `BlockLayer` will be placed on all of the structure.
+the second one will replace each blocks that has the first `BlockLayer` on top of them.
+Then the process is being repeated util the last `BlockLayer`.
+ The blocks are placed after the end of the algorithm for performance gains (or later if `PlaceMoment == PlaceMoment.WORLD_GEN`).
+
+![image](https://github.com/user-attachments/assets/8f0fc129-acbb-4913-a015-1b628403e91a)
+
