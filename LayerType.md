@@ -53,3 +53,11 @@ Then the process is being repeated util the last `BlockLayer`.
 
 ![image](https://github.com/user-attachments/assets/8f0fc129-acbb-4913-a015-1b628403e91a)
 
+## INNER_RADIAL
+The `INNER_RADIAL` `LayerType` will place the `BlockLayer` depending on the distance on the center point.
+![image](https://github.com/user-attachments/assets/f85dceaf-dd77-465e-8fa6-395904d83bd1)
+
+
+## OUTER_RADIAL
+The `OUTER_RADIAL` `LayerType` will place the `BlockLayer` depending on the distance on the center point but with the opposite order of `INNER_RADIAL`.
+![image](https://github.com/user-attachments/assets/2a217fe2-a411-4c63-b819-308d49320f74)
