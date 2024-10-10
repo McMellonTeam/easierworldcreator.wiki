@@ -1,0 +1,45 @@
+## Base
+To assign a `BlockState` to each coordinates, we need 3 things:
+* a list of `BlockLayers`;
+* a `LayerType`;
+* a `PlaceType`;
+
+We're going to focus on `LayerType` for this page. The 2 others can be found on the wiki.
+The `layerPlace` enums allow you to choose wich `BlockLayer`will be choosen from the list of the `BlockLayer`. By default, the `BlockLayer` that will be used id the `SURFACE` one. You have the choice between 6 different types.
+To change a `BlockType`, you can use the following method:
+```java
+shape.setLayersType(Shape.LayersType./*the type you want*/);
+```
+
+## SURFACE
+the `SURFACE` `BlockType` is, as mention earlier, the default one. It can be used to give a natural aspect to your shape. It will choose the `BlockLayer` depending on the blocks on top of him.
+You can see here:
+![image](https://github.com/user-attachments/assets/9af6d215-b029-4504-ab0b-229d8b27e52a)
+![image](https://github.com/user-attachments/assets/3e0ba2e7-cc1f-49fe-9f88-809d852176e5)
+
+To place the half sphere, I uses the following code: 
+```java
+SphereGen sphere = new SphereGen(world, pos, Shape.PlaceMoment.OTHER, 14);
+sphere.setLayersType(Shape.LayersType.SURFACE);
+
+BlockLayer layer1 = new BlockLayer(Blocks.GRASS_BLOCK.getDefaultState(), 1);
+BlockLayer layer2 = new BlockLayer(Blocks.DIRT.getDefaultState(), 1);
+BlockLayer layer3 = new BlockLayer(List.of(Blocks.STONE.getDefaultState(), Blocks.COBBLESTONE.getDefaultState()), 5);
+BlockLayer layer4 = new BlockLayer(Blocks.DEEPSLATE.getDefaultState(), 2);
+sphere.setBlockLayers(List.of(layer1, layer2, layer3, layer4));
+sphere.setHalfSphere(SphereGen.SphereType.HALF);
+sphere.setHalfSphereDirection(Direction.NORTH);
+
+try {
+    sphere.place();
+} catch (IOException e) {
+    e.printStackTrace();
+}
+```
+
+You can see that:
+* the first `BlockLayer` (the grass) is put on top of the sphere with a depth of 1:
+* the second `BlockLayer` (the dirt) is put right under the grass with a depth of 1;
+* the third `BlockLayer` (the stone/ cobblestone) is put under the firt with a depth of 5;
+* the last `BlockLayer` (the deepslate) is put under the stone/cobblestone until the end of the shape;
+
