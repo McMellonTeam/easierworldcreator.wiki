@@ -5,7 +5,9 @@ To assign a `BlockState` to each coordinates, we need 3 things:
 * a `PlaceType`;
 
 We're going to focus on `LayerType` for this page. The 2 others can be found on the wiki.
+
 The `layerPlace` enums allow you to choose wich `BlockLayer`will be choosen from the list of the `BlockLayer`. By default, the `BlockLayer` that will be used id the `SURFACE` one. You have the choice between 6 different types.
+
 To change a `BlockType`, you can use the following method:
 ```java
 shape.setLayersType(Shape.LayersType./*the type you want*/);
@@ -13,6 +15,7 @@ shape.setLayersType(Shape.LayersType./*the type you want*/);
 
 ## SURFACE
 the `SURFACE` `BlockType` is, as mention earlier, the default one. It can be used to give a natural aspect to your shape. It will choose the `BlockLayer` depending on the blocks on top of him.
+
 You can see here:
 ![image](https://github.com/user-attachments/assets/9af6d215-b029-4504-ab0b-229d8b27e52a)
 ![image](https://github.com/user-attachments/assets/3e0ba2e7-cc1f-49fe-9f88-809d852176e5)
