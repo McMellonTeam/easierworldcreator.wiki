@@ -62,4 +62,34 @@ The `INNER_RADIAL` `LayerType` will place the `BlockLayer` depending on the dist
 The `OUTER_RADIAL` `LayerType` will place the `BlockLayer` depending on the distance on the center point but with the opposite order of `INNER_RADIAL`.
 ![image](https://github.com/user-attachments/assets/2a217fe2-a411-4c63-b819-308d49320f74)
 ![image](https://github.com/user-attachments/assets/3bd4e266-dfb9-4157-aa8d-fd7c718ac0c5)
+![image](https://github.com/user-attachments/assets/8fc1b050-12bb-4332-9eb0-bf31ab8f125e)
+
+## INNER_CYLINDRICAL
+as you can see above, the center is a point. The `INNER_CYLINDRICAL` and the `OUTER_CYLINDRICAL` change the center point to an axis.
+
+## OUTER_CYLINDRICAL
+like the `OUTER_RADIAL`, the `OUTER_CYLINDRICAL` invert the `BlockLayer` to choose from.
+
+![image](https://github.com/user-attachments/assets/b22d3a2f-2138-48ab-95ac-4220252df699)
+![image](https://github.com/user-attachments/assets/527f7be6-a5f7-467a-a97c-d73b515fbbea)
+
+## ALONG_DIRECTION
+the Blocks will be placed on a plan orthogonal to an axis that you have determined before.
+
+to change the axis direction, use 
+```java
+shape.setLayerDirection(new Vec3d(/*coordinates*/));
+```
+The normal direction being
+```java
+new Vec3d(0,1,0);
+```
+
+here is 2 cylinder placed with this `LayerType`.
+
+One having all of it's blockLayer beign 2 block depth, the other one having all of it's BlockLayers being 1 block depth.
+
+![image](https://github.com/user-attachments/assets/293953ed-cce8-4a16-967b-236547db5b63)
+
+
 
