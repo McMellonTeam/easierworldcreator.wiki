@@ -87,7 +87,10 @@ new Vec3d(0,1,0);
 
 here is 2 cylinder placed with this `LayerType`.
 
-One having all of it's blockLayer beign 2 block depth, the other one having all of it's BlockLayers being 1 block depth.
+One having all of it's blockLayer beign 2 block depth, the other one having all of it's BlockLayers being 1 block depth. And having this direction:
+```java
+new Vec3d(1,1,0);
+```
 
 ![image](https://github.com/user-attachments/assets/293953ed-cce8-4a16-967b-236547db5b63)
 
