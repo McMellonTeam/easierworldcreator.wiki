@@ -61,3 +61,5 @@ The `INNER_RADIAL` `LayerType` will place the `BlockLayer` depending on the dist
 ## OUTER_RADIAL
 The `OUTER_RADIAL` `LayerType` will place the `BlockLayer` depending on the distance on the center point but with the opposite order of `INNER_RADIAL`.
 ![image](https://github.com/user-attachments/assets/2a217fe2-a411-4c63-b819-308d49320f74)
+![image](https://github.com/user-attachments/assets/3bd4e266-dfb9-4157-aa8d-fd7c718ac0c5)
+
