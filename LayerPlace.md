@@ -36,3 +36,19 @@ BlockLayer layer1 = new BlockLayer(states, 1);
 sphere.setBlockLayers(layer1);
 ```
 ![image](https://github.com/user-attachments/assets/ad5a6fc8-94da-4906-8c64-3f4d0dfd9f65)
+
+## NOISE3D
+In that case, the Blocks will be placed depending on a noise. By default, the noise has a frequency of 0.1f, but you can change it:
+```java
+shape.setNoise(0.05f);
+```
+In our case, we'll stick with the `BlockLayers` provided in the RANDOM case.
+
+```java
+sphere.setLayerPlace(Shape.LayerPlace.NOISE3D);
+FastNoiseLite noise = new FastNoiseLite((int) world.getSeed());
+noise.SetFrequency(0.05f);
+sphere.setNoise(noise);
+```
+![image](https://github.com/user-attachments/assets/3b9cb57a-a97f-43e0-baf1-f3ea73577829)
+
