@@ -19,7 +19,7 @@ new BlockLayer(List/of(Blocks.GRASS.getDefaultState()),1);
 new BlockLayer(List/of(Blocks.DIRT.getDefaultState()),3);
 new BlockLayer(List/of(Blocks.BEDROCK.getDefaultState()),1); 
 ```
-BlockLayers can of course have multiple BlockStates
+each `BlockLayers` can of course have multiple BlockStates
 
 Be sure to have a depth always superior or equal to 1, or when placing your structure in the world, your layer wont be placed 
 
