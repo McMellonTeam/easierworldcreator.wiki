@@ -1,0 +1,1 @@
+The following examples are being taken from my mod [mushroooms-mos](https://modrinth.com/mod/mushroooms). If you want to share your creations with this library, don't hesitate to send me a message and I'll showcase your creations and will mention your mod.
