@@ -195,6 +195,7 @@ public class ModMenuCompat implements ModMenuApi {
     }
 
 }
+```
 and set the entrypoint in your fabric.mod.json
 ```json
 "entrypoints": {
