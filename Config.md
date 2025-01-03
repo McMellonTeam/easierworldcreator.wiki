@@ -102,5 +102,105 @@ public class ExampleConfig {
     }
 }
 ```
+you also need to add translation:
+```json
+"config.mod_id.foo" : "Foo"
+"config.mod_id.bool1test" : "Hello Bool1Test"
+"config.mod_id.bool1test.description" : "This is the Bool1Test description"
+...
+```
+it will create a new screen like this when mod-menu is installed:
+![image](https://github.com/user-attachments/assets/7eb4b6a7-bc35-4d6a-bd32-a7ed6a541c31)
 
- 
+
+## Custom Config Screen
+
+You can also set a custom config screen see [mushrooomsmod-(my-other-mod)](https://github.com/McMellonTeam/mushroooms-mod)
+```java
+public class MushrooomsConfigScreen extends DefaultConfigScreen {
+    //icons
+    private static final Identifier DISCORD_ICON = Identifier.of(EasierWorldCreator.MOD_ID, "textures/gui/discord.png");
+    private static final Identifier GITHUB_ICON = Identifier.of(EasierWorldCreator.MOD_ID, "textures/gui/github.png");
+    private static final Identifier KOFI_ICON = Identifier.of(EasierWorldCreator.MOD_ID, "textures/gui/kofi.png");
+    private static final Identifier CURSEFORGE_ICON = Identifier.of(EasierWorldCreator.MOD_ID, "textures/gui/curseforge.png");
+    private static final Identifier MODRINTH_ICON = Identifier.of(EasierWorldCreator.MOD_ID, "textures/gui/modrinth.png");
+
+    //links
+    private static final String DISCORD_LINK = "https://discord.gg/bAQRUxNyFj";
+    private static final String GITHUB_LINK = "https://github.com/McMellonTeam/mushroooms-mod";
+    private static final String KOFI_LINK = "https://ko-fi.com/rodofire";
+    private static final String CURSEFORGE_LINK = "https://www.curseforge.com/minecraft/mc-mods/mushroooms";
+    private static final String MODRINTH_LINK = "https://modrinth.com/mod/mushroooms";
+
+    public MushrooomsConfigScreen(Screen parent) {
+//we create a custom screen with a custom background
+        super(parent, MushrooomsConfig.CONFIG, MushrooomsMod.MOD_ID, Identifier.of(MushrooomsMod.MOD_ID, "textures/gui/config_background.png"), 1920, 1080, 0xAFAFAFFF, 0xC8000000);
+    }
+
+    @Override
+    protected void init(ConfigCategory category) {
+        super.init(category);
+        List<ImageButtonWidget> buttons = getButtons();
+        for (ImageButtonWidget button : buttons) {
+            this.addDrawableChild(button);
+        }
+    }
+
+    public ImageButtonWidget createButton(String link, int yOffset, Identifier icon) {
+        int getIconSize = getIconSize();
+        MinecraftClient client = MinecraftClient.getInstance();
+        return new ImageButtonWidget(
+                8, client.getWindow().getScaledHeight() / 2 + (int) (yOffset * (getIconSize == 24 ? 1 : 0.75)),
+                getIconSize(), getIconSize(), icon,
+                button -> {
+                    MinecraftClient.getInstance().setScreen(new ConfirmLinkScreen(
+                            open -> {
+                                if (open) {
+                                    Util.getOperatingSystem().open(link);
+                                }
+                                MinecraftClient.getInstance().setScreen(this);
+                            }, link, true)
+                    );
+                }
+        );
+    }
+
+    public int getIconSize() {
+        int large = MinecraftClient.getInstance().getWindow().getScaledHeight();
+        return large < 300 ? 20 : 24;
+    }
+
+    @Unique
+    public List<ImageButtonWidget> getButtons() {
+        List<ImageButtonWidget> buttons = new ArrayList<>();
+        buttons.add(createButton(GITHUB_LINK, 28, GITHUB_ICON));
+        buttons.add(createButton(DISCORD_LINK, 0, DISCORD_ICON));
+        buttons.add(createButton(KOFI_LINK, 56, KOFI_ICON));
+        buttons.add(createButton(CURSEFORGE_LINK, -28, CURSEFORGE_ICON));
+        buttons.add(createButton(MODRINTH_LINK, -56, MODRINTH_ICON));
+        return buttons;
+    }
+
+}
+```
+
+and add the modMenu compat: 
+```java
+public class ModMenuCompat implements ModMenuApi {
+    @Override
+    public ConfigScreenFactory<?> getModConfigScreenFactory() {
+        return MushrooomsConfigScreen::new;
+    }
+
+}
+in your fabric.mos.json
+```json
+"entrypoints": {
+    //other entrypoints
+    "modmenu": [
+      "net.rodofire.mushrooomsmod.compat.ModMenuCompat"
+    ]
+  },
+```
+
+![image](https://github.com/user-attachments/assets/1f34072d-dc51-4e61-93d6-7843de42f594)
