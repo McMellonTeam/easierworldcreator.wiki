@@ -104,18 +104,20 @@ public class ExampleConfig {
 ```
 you also need to add translation:
 ```json
-"config.mod_id.foo" : "Foo"
-"config.mod_id.bool1test" : "Hello Bool1Test"
+"config.mod_id.foo" : "Foo",
+"config.mod_id.bool1test" : "Hello Bool1Test",
 "config.mod_id.bool1test.description" : "This is the Bool1Test description"
 ...
 ```
 it will create a new screen like this when mod-menu is installed:
-![image](https://github.com/user-attachments/assets/7eb4b6a7-bc35-4d6a-bd32-a7ed6a541c31)
+![image](https://github.com/user-attachments/assets/9ccb473a-2194-4e21-92df-0cdabbc13eec)
 
 
 ## Custom Config Screen
 
 You can also set a custom config screen see [mushrooomsmod-(my-other-mod)](https://github.com/McMellonTeam/mushroooms-mod)
+
+I add some custom buttons and a custom background
 ```java
 public class MushrooomsConfigScreen extends DefaultConfigScreen {
     //icons
@@ -184,7 +186,7 @@ public class MushrooomsConfigScreen extends DefaultConfigScreen {
 }
 ```
 
-and add the modMenu compat: 
+You should the add the modMenu compat: 
 ```java
 public class ModMenuCompat implements ModMenuApi {
     @Override
@@ -193,7 +195,7 @@ public class ModMenuCompat implements ModMenuApi {
     }
 
 }
-in your fabric.mos.json
+and set the entrypoint in your fabric.mod.json
 ```json
 "entrypoints": {
     //other entrypoints
