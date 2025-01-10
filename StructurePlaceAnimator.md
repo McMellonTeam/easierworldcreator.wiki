@@ -120,5 +120,11 @@ this graph shows an example where you set the start and the end number of block 
 
 of course, you can have a decreasing curve
 
+
+## AnimatorSound
+this enum determines if the animation should play sound. The sound that will be played correspond to the first block placed the tick
+
+
+
          
          
