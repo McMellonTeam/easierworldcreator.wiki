@@ -29,8 +29,9 @@ You will have to specify the number of blockPerTicks that will be used based on 
 <li> tickN -> min(N * blockPerTick blocks placed, remaining blocks)
 </ul>
 to init the animator, You simply have to specify the number of `BlockPerTicks`
-this graph shows the evolution of the placed block each tick from the start to the end
-![image](https://github.com/user-attachments/assets/dfbb454b-a548-4da9-a1b8-6de8ce30abac)
+this graph shows the evolution of the placed block each tick where blockPerTick = 2
+![image](https://github.com/user-attachments/assets/de82ad6b-8e8c-499b-b764-c06fcdada4ea)
+
 
 
 
