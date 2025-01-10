@@ -21,15 +21,17 @@ this graph shows the number of block placed each tick from the start to the end
 Will place an increasing (or decreasing) number of blocks per ticks linearly.
 You will have to specify the number of blockPerTicks that will be used based on the following principle:
 <ul>
-<li> tick0 -> zero blocks placed
-<li> tick1 -> blockPerTick blocks placed
-<li> tick2 -> 2 * blockPerTick blocks placed
+<li> tick0 -> zero blocks placed </li>
+<li> tick1 -> blockPerTick blocks placed </li>
+<li> tick2 -> 2 * blockPerTick blocks placed </li>
 <p> ...
-<li> tickN-1 -> (N-1) * blockPerTick blocks placed
-<li> tickN -> min(N * blockPerTick blocks placed, remaining blocks)
+<li> tickN-1 -> (N-1) * blockPerTick blocks placed </li>
+<li> tickN -> min(N * blockPerTick blocks placed, remaining blocks) </li>
 </ul>
+
 to init the animator, You simply have to specify the number of `BlockPerTicks`
 this graph shows the evolution of the placed block each tick where blockPerTick = 2
+
 ![image](https://github.com/user-attachments/assets/de82ad6b-8e8c-499b-b764-c06fcdada4ea)
 
 
@@ -48,6 +50,7 @@ You will have to specify the number of blockPerTicks that will be used based on 
 <li> tickN -> min(N * N * blockPerTick blocks placed, remaining blocks)
 </ul>
 <br>
+
 to init the animator, You simply have to specify the number of `BlockPerTicks`
 
 the graph shows the evolution of block placed each tick
@@ -95,6 +98,11 @@ You have to set a bound of blocks StructurePlaceAnimator.
 The related method will then calculate the coefficients
 that will determine how much blocks will be placed each tick.
 
+this graph shows an example where startTick = 10 and end = 30 
+![image](https://github.com/user-attachments/assets/54c3d70e-f24c-45a1-a6db-b0aae37d6006)
+of course, you can have a decreasing curve
+
+
 
 ### `QUADRATIC_TICKS`
 
@@ -110,6 +118,7 @@ that will determine how much blocks will be placed each tick.
 this graph shows an example where you set the start and the end number of block placed each tick 
 ![image](https://github.com/user-attachments/assets/756fb4d9-51ba-4e92-9a63-7b5220a8c5ef)
 
+of course, you can have a decreasing curve
 
          
          
