@@ -8,10 +8,12 @@ In order to use the animator you need to define a `AnimatorTime` and also a `Ani
 ## AnimatorTime
 the animator time define the time your structure will take to be placed. There are many value that you can use:
 
-### CONSTANT_BLOCKS_PER_TICK
+
+### `CONSTANT_BLOCKS_PER_TICK`
 this will place a constant number of block each tick. To use it, you have to set a number of blockPerTick using `setBlocksPerTick()`
 
-### LINEAR_BLOCK_PER_TICK
+
+### `LINEAR_BLOCK_PER_TICK`
 Will place an increasing (or decreasing) number of blocks per ticks linearly.
 You will have to specify the number of blockPerTicks that will be used based on the following principle:
 <ul>
@@ -24,7 +26,8 @@ You will have to specify the number of blockPerTicks that will be used based on 
 </ul>
 to init the animator, You simply have to specify the number of `BlockPerTicks`
 
-### QUADRATIC_BLOCK_PER_TICK
+
+### `QUADRATIC_BLOCK_PER_TICK`
 
 Will place an increasing (or decreasing) number of blocks per ticks that will grow on x².
 You will have to specify the number of blockPerTicks that will be used based on the following principle:
@@ -39,7 +42,9 @@ You will have to specify the number of blockPerTicks that will be used based on 
 <br>
 to init the animator, You simply have to specify the number of `BlockPerTicks`
 
-### RANDOM_BLOCKS_PER_TICK
+
+### `RANDOM_BLOCKS_PER_TICK`
+
 Will place a random number blocks every tick.
 For that you need to use the {@code bounds}:
 
@@ -56,12 +61,15 @@ For example:
 animator.setBounds(5,10);
 ```
 
-### CONSTANT_TICKS
+
+### `CONSTANT_TICKS`
 <p> Determines a fixed number of ticks to place the structure.
 <p> For that, you need to specify the number of ticks: `setTicks()`.
 <p> The structure will then place a number of `blockSize / ticks` block each tick.
 
-### LINEAR_TICKS
+
+### `LINEAR_TICKS`
+
 
 Will place an increasing (or decreasing) number of blocks per ticks linearly.
 You have to set a bound of blocks StructurePlaceAnimator.
@@ -72,7 +80,8 @@ You have to set a bound of blocks StructurePlaceAnimator.
 The related method will then calculate the coefficients
 that will determine how much blocks will be placed each tick.
 
-### QUADRATIC_TICKS
+
+### `QUADRATIC_TICKS`
 
 Will place an increasing (or decreasing) number of blocks per ticks following a quadratic curve.
 You have to set a bound of blocks {@link StructurePlaceAnimator}.
